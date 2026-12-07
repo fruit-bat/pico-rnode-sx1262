@@ -1,0 +1,314 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1522" viewBox="0 0 1200 1522" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14">
+<title>Pico RNode wiring: Raspberry Pi Pico 2 to one or two Waveshare Core1262-868M HF modules, each with its own 3.3 V regulator</title>
+<rect width="1200" height="1522" fill="#ffffff"/>
+<text x="600.0" y="38" text-anchor="middle" font-size="20" font-weight="bold">Pico RNode: Raspberry Pi Pico 2 + Waveshare Core1262-868M HF</text>
+<rect x="230" y="70" width="220" height="1182" rx="8" fill="#f5f5f5" stroke="#212121" stroke-width="2"/>
+<text x="340.0" y="96" text-anchor="middle" font-weight="bold" font-size="16">Raspberry Pi Pico 2</text>
+<text x="340.0" y="116" text-anchor="middle" font-size="12" fill="#555">RP2350</text>
+<rect x="800" y="70" width="220" height="576" rx="8" fill="#f5f5f5" stroke="#212121" stroke-width="2"/>
+<text x="910.0" y="96" text-anchor="middle" font-weight="bold" font-size="16">Core1262-868M HF</text>
+<text x="910.0" y="116" text-anchor="middle" font-size="12" fill="#555">radio 0 · SX1262 · 1.8 V TCXO</text>
+<line x1="450" y1="150" x2="560" y2="150" stroke="#e65100" stroke-width="3"/>
+<line x1="660" y1="150" x2="800" y2="150" stroke="#c62828" stroke-width="3"/>
+<line x1="510" y1="150" x2="510" y2="176" stroke="#e65100" stroke-width="2"/>
+<line x1="499" y1="176" x2="521" y2="176" stroke="#212121" stroke-width="3"/>
+<line x1="499" y1="184" x2="521" y2="184" stroke="#212121" stroke-width="3"/>
+<line x1="510" y1="184" x2="510" y2="226" stroke="#212121" stroke-width="2"/>
+<circle cx="510" cy="150" r="3.5" fill="#e65100"/>
+<circle cx="510" cy="226" r="3.5" fill="#212121"/>
+<text x="525" y="183" font-size="11" fill="#555">1 µF</text>
+<line x1="720" y1="150" x2="720" y2="176" stroke="#c62828" stroke-width="2"/>
+<line x1="709" y1="176" x2="731" y2="176" stroke="#212121" stroke-width="3"/>
+<line x1="709" y1="184" x2="731" y2="184" stroke="#212121" stroke-width="3"/>
+<line x1="720" y1="184" x2="720" y2="226" stroke="#212121" stroke-width="2"/>
+<circle cx="720" cy="150" r="3.5" fill="#c62828"/>
+<circle cx="720" cy="226" r="3.5" fill="#212121"/>
+<text x="735" y="183" font-size="11" fill="#555">1 µF</text>
+<rect x="560" y="128" width="100" height="52" rx="4" fill="#fff8e1" stroke="#212121" stroke-width="2"/>
+<text x="610.0" y="145" text-anchor="middle" font-size="12" font-weight="bold">LDO 3.3 V</text>
+<text x="610.0" y="160" text-anchor="middle" font-size="10" fill="#555">≥ 300 mA</text>
+<text x="564" y="174" font-size="9" fill="#555">IN</text>
+<text x="656" y="174" text-anchor="end" font-size="9" fill="#555">OUT</text>
+<text x="610.0" y="177" text-anchor="middle" font-size="9" fill="#555">GND</text>
+<line x1="610.0" y1="180" x2="610.0" y2="226" stroke="#212121" stroke-width="2"/>
+<circle cx="610.0" cy="226" r="3.5" fill="#212121"/>
+<text x="535.0" y="143" text-anchor="middle" font-size="12" fill="#e65100">5 V</text>
+<text x="752.0" y="143" text-anchor="middle" font-size="12" fill="#c62828">3.3 V</text>
+<circle cx="450" cy="150" r="3.5" fill="#e65100"/>
+<circle cx="800" cy="150" r="3.5" fill="#c62828"/>
+<text x="440" y="155" text-anchor="end">VBUS (5 V)</text>
+<text x="458" y="144" font-size="11" fill="#555">40</text>
+<text x="810" y="155">3V3</text>
+<text x="792" y="144" text-anchor="end" font-size="11" fill="#555">16</text>
+<line x1="450" y1="226" x2="800" y2="226" stroke="#212121" stroke-width="3"/>
+<text x="560.0" y="219" text-anchor="middle" font-size="12" fill="#212121">GND</text>
+<circle cx="450" cy="226" r="3.5" fill="#212121"/>
+<circle cx="800" cy="226" r="3.5" fill="#212121"/>
+<text x="440" y="231" text-anchor="end">GND</text>
+<text x="458" y="220" font-size="11" fill="#555">38</text>
+<text x="810" y="231">GND</text>
+<text x="792" y="220" text-anchor="end" font-size="11" fill="#555">7, 9, 10, 15</text>
+<line x1="450" y1="264" x2="800" y2="264" stroke="#1565c0" stroke-width="2"/>
+<text x="625.0" y="257" text-anchor="middle" font-size="12" fill="#1565c0">SCK</text>
+<circle cx="450" cy="264" r="3.5" fill="#1565c0"/>
+<circle cx="800" cy="264" r="3.5" fill="#1565c0"/>
+<text x="440" y="269" text-anchor="end">GP2  SPI0 SCK</text>
+<text x="458" y="258" font-size="11" fill="#555">4</text>
+<text x="810" y="269">CLK</text>
+<text x="792" y="258" text-anchor="end" font-size="11" fill="#555">5</text>
+<polygon points="678.0,258 692.0,264 678.0,270" fill="#1565c0"/>
+<line x1="450" y1="302" x2="800" y2="302" stroke="#1565c0" stroke-width="2"/>
+<text x="625.0" y="295" text-anchor="middle" font-size="12" fill="#1565c0">MOSI</text>
+<circle cx="450" cy="302" r="3.5" fill="#1565c0"/>
+<circle cx="800" cy="302" r="3.5" fill="#1565c0"/>
+<text x="440" y="307" text-anchor="end">GP3  SPI0 TX</text>
+<text x="458" y="296" font-size="11" fill="#555">5</text>
+<text x="810" y="307">MOSI</text>
+<text x="792" y="296" text-anchor="end" font-size="11" fill="#555">4</text>
+<polygon points="678.0,296 692.0,302 678.0,308" fill="#1565c0"/>
+<line x1="450" y1="340" x2="800" y2="340" stroke="#1565c0" stroke-width="2"/>
+<text x="625.0" y="333" text-anchor="middle" font-size="12" fill="#1565c0">MISO</text>
+<circle cx="450" cy="340" r="3.5" fill="#1565c0"/>
+<circle cx="800" cy="340" r="3.5" fill="#1565c0"/>
+<text x="440" y="345" text-anchor="end">GP4  SPI0 RX</text>
+<text x="458" y="334" font-size="11" fill="#555">6</text>
+<text x="810" y="345">MISO</text>
+<text x="792" y="334" text-anchor="end" font-size="11" fill="#555">3</text>
+<polygon points="572.0,334 558.0,340 572.0,346" fill="#1565c0"/>
+<line x1="450" y1="378" x2="800" y2="378" stroke="#1565c0" stroke-width="2"/>
+<text x="625.0" y="371" text-anchor="middle" font-size="12" fill="#1565c0">NSS</text>
+<circle cx="450" cy="378" r="3.5" fill="#1565c0"/>
+<circle cx="800" cy="378" r="3.5" fill="#1565c0"/>
+<text x="440" y="383" text-anchor="end">GP5  SPI0 CSn</text>
+<text x="458" y="372" font-size="11" fill="#555">7</text>
+<text x="810" y="383">CS</text>
+<text x="792" y="372" text-anchor="end" font-size="11" fill="#555">6</text>
+<polygon points="678.0,372 692.0,378 678.0,384" fill="#1565c0"/>
+<line x1="450" y1="416" x2="800" y2="416" stroke="#6a1b9a" stroke-width="2"/>
+<text x="625.0" y="409" text-anchor="middle" font-size="12" fill="#6a1b9a">RESET</text>
+<circle cx="450" cy="416" r="3.5" fill="#6a1b9a"/>
+<circle cx="800" cy="416" r="3.5" fill="#6a1b9a"/>
+<text x="440" y="421" text-anchor="end">GP6</text>
+<text x="458" y="410" font-size="11" fill="#555">9</text>
+<text x="810" y="421">RESET</text>
+<text x="792" y="410" text-anchor="end" font-size="11" fill="#555">2</text>
+<polygon points="678.0,410 692.0,416 678.0,422" fill="#6a1b9a"/>
+<line x1="450" y1="454" x2="800" y2="454" stroke="#6a1b9a" stroke-width="2"/>
+<text x="625.0" y="447" text-anchor="middle" font-size="12" fill="#6a1b9a">BUSY</text>
+<circle cx="450" cy="454" r="3.5" fill="#6a1b9a"/>
+<circle cx="800" cy="454" r="3.5" fill="#6a1b9a"/>
+<text x="440" y="459" text-anchor="end">GP7</text>
+<text x="458" y="448" font-size="11" fill="#555">10</text>
+<text x="810" y="459">BUSY</text>
+<text x="792" y="448" text-anchor="end" font-size="11" fill="#555">1</text>
+<polygon points="572.0,448 558.0,454 572.0,460" fill="#6a1b9a"/>
+<line x1="450" y1="492" x2="800" y2="492" stroke="#6a1b9a" stroke-width="2"/>
+<text x="625.0" y="485" text-anchor="middle" font-size="12" fill="#6a1b9a">IRQ</text>
+<circle cx="450" cy="492" r="3.5" fill="#6a1b9a"/>
+<circle cx="800" cy="492" r="3.5" fill="#6a1b9a"/>
+<text x="440" y="497" text-anchor="end">GP20</text>
+<text x="458" y="486" font-size="11" fill="#555">26</text>
+<text x="810" y="497">DIO1</text>
+<text x="792" y="486" text-anchor="end" font-size="11" fill="#555">14</text>
+<polygon points="572.0,486 558.0,492 572.0,498" fill="#6a1b9a"/>
+<line x1="450" y1="530" x2="800" y2="530" stroke="#2e7d32" stroke-width="2"/>
+<text x="625.0" y="523" text-anchor="middle" font-size="12" fill="#2e7d32">TXEN</text>
+<circle cx="450" cy="530" r="3.5" fill="#2e7d32"/>
+<circle cx="800" cy="530" r="3.5" fill="#2e7d32"/>
+<text x="440" y="535" text-anchor="end">GP21</text>
+<text x="458" y="524" font-size="11" fill="#555">27</text>
+<text x="810" y="535">TXEN</text>
+<text x="792" y="524" text-anchor="end" font-size="11" fill="#555">12</text>
+<polygon points="678.0,524 692.0,530 678.0,536" fill="#2e7d32"/>
+<line x1="450" y1="568" x2="800" y2="568" stroke="#2e7d32" stroke-width="2"/>
+<text x="625.0" y="561" text-anchor="middle" font-size="12" fill="#2e7d32">RXEN</text>
+<circle cx="450" cy="568" r="3.5" fill="#2e7d32"/>
+<circle cx="800" cy="568" r="3.5" fill="#2e7d32"/>
+<text x="440" y="573" text-anchor="end">GP22</text>
+<text x="458" y="562" font-size="11" fill="#555">29</text>
+<text x="810" y="573">RXEN</text>
+<text x="792" y="562" text-anchor="end" font-size="11" fill="#555">11</text>
+<polygon points="678.0,562 692.0,568 678.0,574" fill="#2e7d32"/>
+<line x1="800" y1="606" x2="770" y2="606" stroke="#9e9e9e" stroke-width="2"/>
+<path d="M764,600 l12,12 M764,612 l12,-12" stroke="#9e9e9e" stroke-width="2"/>
+<text x="810" y="611" fill="#757575">DIO2</text>
+<text x="792" y="598" text-anchor="end" font-size="11" fill="#555">13</text>
+<text x="756" y="611" text-anchor="end" font-size="12" fill="#757575">not connected</text>
+<text x="1010" y="383" text-anchor="end">ANT</text>
+<text x="1028" y="372" font-size="11" fill="#555">8</text>
+<path d="M1020,378 H1110 V308" fill="none" stroke="#212121" stroke-width="2"/>
+<circle cx="1020" cy="378" r="3.5" fill="#212121"/>
+<path d="M1110,308 l-22,-30 h44 z" fill="none" stroke="#212121" stroke-width="2"/>
+<text x="1110" y="406" text-anchor="middle" font-size="12">868 MHz</text>
+<text x="1110" y="422" text-anchor="middle" font-size="12">antenna, 50 Ω</text>
+<text x="1008" y="454" text-anchor="end" font-size="11" fill="#555">DIO3 drives the TCXO</text>
+<text x="1008" y="472" text-anchor="end" font-size="11" fill="#555">inside the module.</text>
+<text x="1008" y="490" text-anchor="end" font-size="11" fill="#555"></text>
+<text x="1008" y="508" text-anchor="end" font-size="11" fill="#555">TXEN/RXEN select the</text>
+<text x="1008" y="526" text-anchor="end" font-size="11" fill="#555">RF switch: DIO2 does not.</text>
+<rect x="800" y="676" width="220" height="576" rx="8" fill="#fafafa" stroke="#212121" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="910.0" y="702" text-anchor="middle" font-weight="bold" font-size="16">Core1262-868M HF</text>
+<text x="910.0" y="722" text-anchor="middle" font-size="12" fill="#555">radio 1 · two-radio build only</text>
+<line x1="450" y1="756" x2="560" y2="756" stroke="#e65100" stroke-width="3" stroke-dasharray="8 5"/>
+<line x1="660" y1="756" x2="800" y2="756" stroke="#c62828" stroke-width="3" stroke-dasharray="8 5"/>
+<line x1="510" y1="756" x2="510" y2="782" stroke="#e65100" stroke-width="2" stroke-dasharray="8 5"/>
+<line x1="499" y1="782" x2="521" y2="782" stroke="#212121" stroke-width="3"/>
+<line x1="499" y1="790" x2="521" y2="790" stroke="#212121" stroke-width="3"/>
+<line x1="510" y1="790" x2="510" y2="832" stroke="#212121" stroke-width="2" stroke-dasharray="8 5"/>
+<circle cx="510" cy="756" r="3.5" fill="#e65100"/>
+<circle cx="510" cy="832" r="3.5" fill="#212121"/>
+<text x="525" y="789" font-size="11" fill="#555">1 µF</text>
+<line x1="720" y1="756" x2="720" y2="782" stroke="#c62828" stroke-width="2" stroke-dasharray="8 5"/>
+<line x1="709" y1="782" x2="731" y2="782" stroke="#212121" stroke-width="3"/>
+<line x1="709" y1="790" x2="731" y2="790" stroke="#212121" stroke-width="3"/>
+<line x1="720" y1="790" x2="720" y2="832" stroke="#212121" stroke-width="2" stroke-dasharray="8 5"/>
+<circle cx="720" cy="756" r="3.5" fill="#c62828"/>
+<circle cx="720" cy="832" r="3.5" fill="#212121"/>
+<text x="735" y="789" font-size="11" fill="#555">1 µF</text>
+<rect x="560" y="734" width="100" height="52" rx="4" fill="#fff8e1" stroke="#212121" stroke-width="2"/>
+<text x="610.0" y="751" text-anchor="middle" font-size="12" font-weight="bold">LDO 3.3 V</text>
+<text x="610.0" y="766" text-anchor="middle" font-size="10" fill="#555">≥ 300 mA</text>
+<text x="564" y="780" font-size="9" fill="#555">IN</text>
+<text x="656" y="780" text-anchor="end" font-size="9" fill="#555">OUT</text>
+<text x="610.0" y="783" text-anchor="middle" font-size="9" fill="#555">GND</text>
+<line x1="610.0" y1="786" x2="610.0" y2="832" stroke="#212121" stroke-width="2" stroke-dasharray="8 5"/>
+<circle cx="610.0" cy="832" r="3.5" fill="#212121"/>
+<text x="535.0" y="749" text-anchor="middle" font-size="12" fill="#e65100">5 V</text>
+<text x="752.0" y="749" text-anchor="middle" font-size="12" fill="#c62828">3.3 V</text>
+<circle cx="450" cy="756" r="3.5" fill="#e65100"/>
+<circle cx="800" cy="756" r="3.5" fill="#c62828"/>
+<text x="440" y="761" text-anchor="end">VBUS (5 V)</text>
+<text x="458" y="750" font-size="11" fill="#555">40</text>
+<text x="810" y="761">3V3</text>
+<text x="792" y="750" text-anchor="end" font-size="11" fill="#555">16</text>
+<line x1="450" y1="832" x2="800" y2="832" stroke="#212121" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="560.0" y="825" text-anchor="middle" font-size="12" fill="#212121">GND</text>
+<circle cx="450" cy="832" r="3.5" fill="#212121"/>
+<circle cx="800" cy="832" r="3.5" fill="#212121"/>
+<text x="440" y="837" text-anchor="end">GND</text>
+<text x="458" y="826" font-size="11" fill="#555">23</text>
+<text x="810" y="837">GND</text>
+<text x="792" y="826" text-anchor="end" font-size="11" fill="#555">7, 9, 10, 15</text>
+<line x1="450" y1="870" x2="800" y2="870" stroke="#1565c0" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="625.0" y="863" text-anchor="middle" font-size="12" fill="#1565c0">SCK</text>
+<circle cx="450" cy="870" r="3.5" fill="#1565c0"/>
+<circle cx="800" cy="870" r="3.5" fill="#1565c0"/>
+<text x="440" y="875" text-anchor="end">GP10  SPI1 SCK</text>
+<text x="458" y="864" font-size="11" fill="#555">14</text>
+<text x="810" y="875">CLK</text>
+<text x="792" y="864" text-anchor="end" font-size="11" fill="#555">5</text>
+<polygon points="678.0,864 692.0,870 678.0,876" fill="#1565c0"/>
+<line x1="450" y1="908" x2="800" y2="908" stroke="#1565c0" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="625.0" y="901" text-anchor="middle" font-size="12" fill="#1565c0">MOSI</text>
+<circle cx="450" cy="908" r="3.5" fill="#1565c0"/>
+<circle cx="800" cy="908" r="3.5" fill="#1565c0"/>
+<text x="440" y="913" text-anchor="end">GP11  SPI1 TX</text>
+<text x="458" y="902" font-size="11" fill="#555">15</text>
+<text x="810" y="913">MOSI</text>
+<text x="792" y="902" text-anchor="end" font-size="11" fill="#555">4</text>
+<polygon points="678.0,902 692.0,908 678.0,914" fill="#1565c0"/>
+<line x1="450" y1="946" x2="800" y2="946" stroke="#1565c0" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="625.0" y="939" text-anchor="middle" font-size="12" fill="#1565c0">MISO</text>
+<circle cx="450" cy="946" r="3.5" fill="#1565c0"/>
+<circle cx="800" cy="946" r="3.5" fill="#1565c0"/>
+<text x="440" y="951" text-anchor="end">GP12  SPI1 RX</text>
+<text x="458" y="940" font-size="11" fill="#555">16</text>
+<text x="810" y="951">MISO</text>
+<text x="792" y="940" text-anchor="end" font-size="11" fill="#555">3</text>
+<polygon points="572.0,940 558.0,946 572.0,952" fill="#1565c0"/>
+<line x1="450" y1="984" x2="800" y2="984" stroke="#1565c0" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="625.0" y="977" text-anchor="middle" font-size="12" fill="#1565c0">NSS</text>
+<circle cx="450" cy="984" r="3.5" fill="#1565c0"/>
+<circle cx="800" cy="984" r="3.5" fill="#1565c0"/>
+<text x="440" y="989" text-anchor="end">GP13  SPI1 CSn</text>
+<text x="458" y="978" font-size="11" fill="#555">17</text>
+<text x="810" y="989">CS</text>
+<text x="792" y="978" text-anchor="end" font-size="11" fill="#555">6</text>
+<polygon points="678.0,978 692.0,984 678.0,990" fill="#1565c0"/>
+<line x1="450" y1="1022" x2="800" y2="1022" stroke="#6a1b9a" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="625.0" y="1015" text-anchor="middle" font-size="12" fill="#6a1b9a">RESET</text>
+<circle cx="450" cy="1022" r="3.5" fill="#6a1b9a"/>
+<circle cx="800" cy="1022" r="3.5" fill="#6a1b9a"/>
+<text x="440" y="1027" text-anchor="end">GP14</text>
+<text x="458" y="1016" font-size="11" fill="#555">19</text>
+<text x="810" y="1027">RESET</text>
+<text x="792" y="1016" text-anchor="end" font-size="11" fill="#555">2</text>
+<polygon points="678.0,1016 692.0,1022 678.0,1028" fill="#6a1b9a"/>
+<line x1="450" y1="1060" x2="800" y2="1060" stroke="#6a1b9a" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="625.0" y="1053" text-anchor="middle" font-size="12" fill="#6a1b9a">BUSY</text>
+<circle cx="450" cy="1060" r="3.5" fill="#6a1b9a"/>
+<circle cx="800" cy="1060" r="3.5" fill="#6a1b9a"/>
+<text x="440" y="1065" text-anchor="end">GP15</text>
+<text x="458" y="1054" font-size="11" fill="#555">20</text>
+<text x="810" y="1065">BUSY</text>
+<text x="792" y="1054" text-anchor="end" font-size="11" fill="#555">1</text>
+<polygon points="572.0,1054 558.0,1060 572.0,1066" fill="#6a1b9a"/>
+<line x1="450" y1="1098" x2="800" y2="1098" stroke="#6a1b9a" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="625.0" y="1091" text-anchor="middle" font-size="12" fill="#6a1b9a">IRQ</text>
+<circle cx="450" cy="1098" r="3.5" fill="#6a1b9a"/>
+<circle cx="800" cy="1098" r="3.5" fill="#6a1b9a"/>
+<text x="440" y="1103" text-anchor="end">GP16</text>
+<text x="458" y="1092" font-size="11" fill="#555">21</text>
+<text x="810" y="1103">DIO1</text>
+<text x="792" y="1092" text-anchor="end" font-size="11" fill="#555">14</text>
+<polygon points="572.0,1092 558.0,1098 572.0,1104" fill="#6a1b9a"/>
+<line x1="450" y1="1136" x2="800" y2="1136" stroke="#2e7d32" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="625.0" y="1129" text-anchor="middle" font-size="12" fill="#2e7d32">TXEN</text>
+<circle cx="450" cy="1136" r="3.5" fill="#2e7d32"/>
+<circle cx="800" cy="1136" r="3.5" fill="#2e7d32"/>
+<text x="440" y="1141" text-anchor="end">GP17</text>
+<text x="458" y="1130" font-size="11" fill="#555">22</text>
+<text x="810" y="1141">TXEN</text>
+<text x="792" y="1130" text-anchor="end" font-size="11" fill="#555">12</text>
+<polygon points="678.0,1130 692.0,1136 678.0,1142" fill="#2e7d32"/>
+<line x1="450" y1="1174" x2="800" y2="1174" stroke="#2e7d32" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="625.0" y="1167" text-anchor="middle" font-size="12" fill="#2e7d32">RXEN</text>
+<circle cx="450" cy="1174" r="3.5" fill="#2e7d32"/>
+<circle cx="800" cy="1174" r="3.5" fill="#2e7d32"/>
+<text x="440" y="1179" text-anchor="end">GP18</text>
+<text x="458" y="1168" font-size="11" fill="#555">24</text>
+<text x="810" y="1179">RXEN</text>
+<text x="792" y="1168" text-anchor="end" font-size="11" fill="#555">11</text>
+<polygon points="678.0,1168 692.0,1174 678.0,1180" fill="#2e7d32"/>
+<line x1="800" y1="1212" x2="770" y2="1212" stroke="#9e9e9e" stroke-width="2"/>
+<path d="M764,1206 l12,12 M764,1218 l12,-12" stroke="#9e9e9e" stroke-width="2"/>
+<text x="810" y="1217" fill="#757575">DIO2</text>
+<text x="792" y="1204" text-anchor="end" font-size="11" fill="#555">13</text>
+<text x="756" y="1217" text-anchor="end" font-size="12" fill="#757575">not connected</text>
+<text x="1010" y="989" text-anchor="end">ANT</text>
+<text x="1028" y="978" font-size="11" fill="#555">8</text>
+<path d="M1020,984 H1110 V914" fill="none" stroke="#212121" stroke-width="2"/>
+<circle cx="1020" cy="984" r="3.5" fill="#212121"/>
+<path d="M1110,914 l-22,-30 h44 z" fill="none" stroke="#212121" stroke-width="2"/>
+<text x="1110" y="1012" text-anchor="middle" font-size="12">868 MHz</text>
+<text x="1110" y="1028" text-anchor="middle" font-size="12">antenna, 50 Ω</text>
+<text x="1008" y="1060" text-anchor="end" font-size="11" fill="#555">DIO3 drives the TCXO</text>
+<text x="1008" y="1078" text-anchor="end" font-size="11" fill="#555">inside the module.</text>
+<text x="1008" y="1096" text-anchor="end" font-size="11" fill="#555"></text>
+<text x="1008" y="1114" text-anchor="end" font-size="11" fill="#555">TXEN/RXEN select the</text>
+<text x="1008" y="1132" text-anchor="end" font-size="11" fill="#555">RF switch: DIO2 does not.</text>
+<rect x="216" y="246" width="20" height="36" rx="3" fill="#bdbdbd" stroke="#212121"/>
+<text x="244" y="269" font-size="12">USB</text>
+<line x1="170" y1="264" x2="216" y2="264" stroke="#212121" stroke-width="3"/>
+<rect x="30" y="204" width="140" height="120" rx="8" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+<text x="100.0" y="228" text-anchor="middle" font-size="14" font-weight="bold">Host</text>
+<text x="100.0" y="248" text-anchor="middle" font-size="14">Reticulum</text>
+<text x="100.0" y="268" text-anchor="middle" font-size="11"></text>
+<text x="100.0" y="288" text-anchor="middle" font-size="11">if00: RNode (KISS)</text>
+<text x="100.0" y="308" text-anchor="middle" font-size="11">if02: RNode log</text>
+<text x="100.0" y="344" text-anchor="middle" font-size="11" fill="#555">USB powers everything:</text>
+<text x="100.0" y="360" text-anchor="middle" font-size="11" fill="#555">VBUS = USB 5 V</text>
+<text x="242" y="492" font-size="11" fill="#555">LED on GP25:</text>
+<text x="242" y="508" font-size="11" fill="#555">lit while transmitting,</text>
+<text x="242" y="524" font-size="11" fill="#555">flashes on receive</text>
+<text x="40" y="1292" font-weight="bold">Notes</text>
+<text x="40" y="1314" font-size="12">Small grey numbers are physical pin numbers. Pico GND is also on pins 3, 8, 13, 18, 28 and 33.</text>
+<text x="40" y="1334" font-size="12">Module pins, viewed from the top with the antenna pad bottom left: 1–8 down the left side, 9–16 up the right.</text>
+<text x="40" y="1354" font-size="12">Each module has its own 3.3 V low-dropout regulator (LDO), fed from VBUS (pin 40, the USB 5 V), rated 300 mA or more:</text>
+<text x="40" y="1374" font-size="12">    for example an AP2112K-3.3 (600 mA), with 1 µF ceramic capacitors at its input and output, and its EN pin tied to IN.</text>
+<text x="40" y="1394" font-size="12">    A module transmitting at 22 dBm draws about 120 mA. With USB 2.0's 500 mA, two modules and the Pico fit.</text>
+<text x="40" y="1414" font-size="12">With one module at low power, its 3V3 can come from the Pico's 3V3(OUT) (pin 36) instead, without a regulator.</text>
+<text x="40" y="1434" font-size="12">Connect all four GND pins of each module. Radio 1 (dashed) is only for the two-radio build.</text>
+<text x="40" y="1454" font-size="12">Arrows show signal direction. SPI runs at 8 MHz. GPIO maps: SX1262_PICO_CORE1262_HF(_SPI1) in include/sx1262-pico.h.</text>
+<text x="40" y="1474" font-size="12">Never transmit without the antenna attached.</text>
+</svg>
